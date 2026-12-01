@@ -1,10 +1,87 @@
 [
   {
+    "policy_id": "179923",
+    "slug": "179923",
+    "relative_path": "/assets/thumbnails/179923.jpg",
+    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179923.jpg",
+    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179923"
+  },
+  {
+    "policy_id": "179921",
+    "slug": "179921",
+    "relative_path": "/assets/thumbnails/179921.jpg",
+    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179921.jpg",
+    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179921"
+  },
+  {
+    "policy_id": "179920",
+    "slug": "179920",
+    "relative_path": "/assets/thumbnails/179920.jpg",
+    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179920.jpg",
+    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179920"
+  },
+  {
+    "policy_id": "179919",
+    "slug": "179919",
+    "relative_path": "/assets/thumbnails/179919.jpg",
+    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179919.jpg",
+    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179919"
+  },
+  {
+    "policy_id": "179918",
+    "slug": "179918",
+    "relative_path": "/assets/thumbnails/179918.jpg",
+    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179918.jpg",
+    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179918"
+  },
+  {
+    "policy_id": "179917",
+    "slug": "179917",
+    "relative_path": "/assets/thumbnails/179917.jpg",
+    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179917.jpg",
+    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179917"
+  },
+  {
+    "policy_id": "179916",
+    "slug": "179916",
+    "relative_path": "/assets/thumbnails/179916.jpg",
+    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179916.jpg",
+    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179916"
+  },
+  {
+    "policy_id": "179915",
+    "slug": "179915",
+    "relative_path": "/assets/thumbnails/179915.jpg",
+    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179915.jpg",
+    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179915"
+  },
+  {
     "policy_id": "179914",
     "slug": "179914",
     "relative_path": "/assets/thumbnails/179914.jpg",
     "public_url": "https://pol.cbbxs.com/assets/thumbnails/179914.jpg",
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179914"
+  },
+  {
+    "policy_id": "179913",
+    "slug": "179913",
+    "relative_path": "/assets/thumbnails/179913.jpg",
+    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179913.jpg",
+    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179913"
+  },
+  {
+    "policy_id": "179912",
+    "slug": "179912",
+    "relative_path": "/assets/thumbnails/179912.jpg",
+    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179912.jpg",
+    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179912"
+  },
+  {
+    "policy_id": "179911",
+    "slug": "179911",
+    "relative_path": "/assets/thumbnails/179911.jpg",
+    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179911.jpg",
+    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179911"
   },
   {
     "policy_id": "179909",
@@ -40,6 +117,13 @@
     "relative_path": "/assets/thumbnails/179903.jpg",
     "public_url": "https://pol.cbbxs.com/assets/thumbnails/179903.jpg",
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179903"
+  },
+  {
+    "policy_id": "179902",
+    "slug": "179902",
+    "relative_path": "/assets/thumbnails/179902.jpg",
+    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179902.jpg",
+    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179902"
   },
   {
     "policy_id": "179901",
@@ -82,6 +166,13 @@
     "relative_path": "/assets/thumbnails/179894.jpg",
     "public_url": "https://pol.cbbxs.com/assets/thumbnails/179894.jpg",
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179894"
+  },
+  {
+    "policy_id": "179891",
+    "slug": "179891",
+    "relative_path": "/assets/thumbnails/179891.jpg",
+    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179891.jpg",
+    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179891"
   },
   {
     "policy_id": "179890",
@@ -182,20 +273,6 @@
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179871"
   },
   {
-    "policy_id": "179869",
-    "slug": "179869",
-    "relative_path": "/assets/thumbnails/179869.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179869.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179869"
-  },
-  {
-    "policy_id": "179867",
-    "slug": "179867",
-    "relative_path": "/assets/thumbnails/179867.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179867.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179867"
-  },
-  {
     "policy_id": "179866",
     "slug": "179866",
     "relative_path": "/assets/thumbnails/179866.jpg",
@@ -229,13 +306,6 @@
     "relative_path": "/assets/thumbnails/179860.jpg",
     "public_url": "https://pol.cbbxs.com/assets/thumbnails/179860.jpg",
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179860"
-  },
-  {
-    "policy_id": "179859",
-    "slug": "179859",
-    "relative_path": "/assets/thumbnails/179859.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179859.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179859"
   },
   {
     "policy_id": "179857",
@@ -434,25 +504,11 @@
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179814"
   },
   {
-    "policy_id": "179813",
-    "slug": "179813",
-    "relative_path": "/assets/thumbnails/179813.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179813.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179813"
-  },
-  {
     "policy_id": "179806",
     "slug": "179806",
     "relative_path": "/assets/thumbnails/179806.jpg",
     "public_url": "https://pol.cbbxs.com/assets/thumbnails/179806.jpg",
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179806"
-  },
-  {
-    "policy_id": "179803",
-    "slug": "179803",
-    "relative_path": "/assets/thumbnails/179803.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179803.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179803"
   },
   {
     "policy_id": "179799",
@@ -462,32 +518,11 @@
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179799"
   },
   {
-    "policy_id": "179798",
-    "slug": "179798",
-    "relative_path": "/assets/thumbnails/179798.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179798.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179798"
-  },
-  {
     "policy_id": "179796",
     "slug": "179796",
     "relative_path": "/assets/thumbnails/179796.jpg",
     "public_url": "https://pol.cbbxs.com/assets/thumbnails/179796.jpg",
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179796"
-  },
-  {
-    "policy_id": "179789",
-    "slug": "179789",
-    "relative_path": "/assets/thumbnails/179789.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179789.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179789"
-  },
-  {
-    "policy_id": "179786",
-    "slug": "179786",
-    "relative_path": "/assets/thumbnails/179786.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179786.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179786"
   },
   {
     "policy_id": "179783",
@@ -497,39 +532,11 @@
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179783"
   },
   {
-    "policy_id": "179779",
-    "slug": "179779",
-    "relative_path": "/assets/thumbnails/179779.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179779.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179779"
-  },
-  {
-    "policy_id": "179777",
-    "slug": "179777",
-    "relative_path": "/assets/thumbnails/179777.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179777.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179777"
-  },
-  {
     "policy_id": "179773",
     "slug": "179773",
     "relative_path": "/assets/thumbnails/179773.jpg",
     "public_url": "https://pol.cbbxs.com/assets/thumbnails/179773.jpg",
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179773"
-  },
-  {
-    "policy_id": "179767",
-    "slug": "179767",
-    "relative_path": "/assets/thumbnails/179767.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179767.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179767"
-  },
-  {
-    "policy_id": "179761",
-    "slug": "179761",
-    "relative_path": "/assets/thumbnails/179761.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179761.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179761"
   },
   {
     "policy_id": "179758",
@@ -553,13 +560,6 @@
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179748"
   },
   {
-    "policy_id": "179722",
-    "slug": "179722",
-    "relative_path": "/assets/thumbnails/179722.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179722.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179722"
-  },
-  {
     "policy_id": "179717",
     "slug": "179717",
     "relative_path": "/assets/thumbnails/179717.jpg",
@@ -581,20 +581,6 @@
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179698"
   },
   {
-    "policy_id": "179696",
-    "slug": "179696",
-    "relative_path": "/assets/thumbnails/179696.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179696.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179696"
-  },
-  {
-    "policy_id": "179694",
-    "slug": "179694",
-    "relative_path": "/assets/thumbnails/179694.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179694.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179694"
-  },
-  {
     "policy_id": "179685",
     "slug": "179685",
     "relative_path": "/assets/thumbnails/179685.jpg",
@@ -609,32 +595,11 @@
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179684"
   },
   {
-    "policy_id": "179682",
-    "slug": "179682",
-    "relative_path": "/assets/thumbnails/179682.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179682.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179682"
-  },
-  {
     "policy_id": "179675",
     "slug": "179675",
     "relative_path": "/assets/thumbnails/179675.jpg",
     "public_url": "https://pol.cbbxs.com/assets/thumbnails/179675.jpg",
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179675"
-  },
-  {
-    "policy_id": "179663",
-    "slug": "179663",
-    "relative_path": "/assets/thumbnails/179663.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179663.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179663"
-  },
-  {
-    "policy_id": "179659",
-    "slug": "179659",
-    "relative_path": "/assets/thumbnails/179659.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179659.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179659"
   },
   {
     "policy_id": "179656",
@@ -644,39 +609,11 @@
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179656"
   },
   {
-    "policy_id": "179655",
-    "slug": "179655",
-    "relative_path": "/assets/thumbnails/179655.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179655.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179655"
-  },
-  {
-    "policy_id": "179647",
-    "slug": "179647",
-    "relative_path": "/assets/thumbnails/179647.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179647.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179647"
-  },
-  {
-    "policy_id": "179630",
-    "slug": "179630",
-    "relative_path": "/assets/thumbnails/179630.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179630.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179630"
-  },
-  {
     "policy_id": "179618",
     "slug": "179618",
     "relative_path": "/assets/thumbnails/179618.jpg",
     "public_url": "https://pol.cbbxs.com/assets/thumbnails/179618.jpg",
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179618"
-  },
-  {
-    "policy_id": "179617",
-    "slug": "179617",
-    "relative_path": "/assets/thumbnails/179617.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179617.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179617"
   },
   {
     "policy_id": "179595",
@@ -691,20 +628,6 @@
     "relative_path": "/assets/thumbnails/179577.jpg",
     "public_url": "https://pol.cbbxs.com/assets/thumbnails/179577.jpg",
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179577"
-  },
-  {
-    "policy_id": "179417",
-    "slug": "179417",
-    "relative_path": "/assets/thumbnails/179417.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179417.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179417"
-  },
-  {
-    "policy_id": "179386",
-    "slug": "179386",
-    "relative_path": "/assets/thumbnails/179386.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179386.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179386"
   },
   {
     "policy_id": "179365",
@@ -742,25 +665,11 @@
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179207"
   },
   {
-    "policy_id": "179184",
-    "slug": "179184",
-    "relative_path": "/assets/thumbnails/179184.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179184.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179184"
-  },
-  {
     "policy_id": "179115",
     "slug": "179115",
     "relative_path": "/assets/thumbnails/179115.jpg",
     "public_url": "https://pol.cbbxs.com/assets/thumbnails/179115.jpg",
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179115"
-  },
-  {
-    "policy_id": "179024",
-    "slug": "179024",
-    "relative_path": "/assets/thumbnails/179024.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/179024.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179024"
   },
   {
     "policy_id": "178990",
@@ -910,13 +819,6 @@
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177721"
   },
   {
-    "policy_id": "177563",
-    "slug": "177563",
-    "relative_path": "/assets/thumbnails/177563.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/177563.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=177563"
-  },
-  {
     "policy_id": "177493",
     "slug": "177493",
     "relative_path": "/assets/thumbnails/177493.jpg",
@@ -1043,13 +945,6 @@
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176810"
   },
   {
-    "policy_id": "176782",
-    "slug": "176782",
-    "relative_path": "/assets/thumbnails/176782.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/176782.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176782"
-  },
-  {
     "policy_id": "176741",
     "slug": "176741",
     "relative_path": "/assets/thumbnails/176741.jpg",
@@ -1092,25 +987,11 @@
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176442"
   },
   {
-    "policy_id": "176316",
-    "slug": "176316",
-    "relative_path": "/assets/thumbnails/176316.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/176316.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176316"
-  },
-  {
     "policy_id": "176286",
     "slug": "176286",
     "relative_path": "/assets/thumbnails/176286.jpg",
     "public_url": "https://pol.cbbxs.com/assets/thumbnails/176286.jpg",
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176286"
-  },
-  {
-    "policy_id": "176248",
-    "slug": "176248",
-    "relative_path": "/assets/thumbnails/176248.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/176248.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176248"
   },
   {
     "policy_id": "176224",
@@ -1125,13 +1006,6 @@
     "relative_path": "/assets/thumbnails/176129.jpg",
     "public_url": "https://pol.cbbxs.com/assets/thumbnails/176129.jpg",
     "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176129"
-  },
-  {
-    "policy_id": "176090",
-    "slug": "176090",
-    "relative_path": "/assets/thumbnails/176090.jpg",
-    "public_url": "https://pol.cbbxs.com/assets/thumbnails/176090.jpg",
-    "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=176090"
   },
   {
     "policy_id": "176085",
