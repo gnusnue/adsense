@@ -1,9 +1,9 @@
 {
-  "run_id": "policy-48515538929",
-  "generated_pages": 200,
+  "run_id": "policy-48767983126",
+  "generated_pages": 191,
   "excluded_pages": 0,
-  "sitemap_entries": 200,
-  "build_sha": "38e0f0e62e230cce3dfad2e87216ef09de45b076",
-  "generated_at": "2026-12-10T09:46:19.213385+00:00",
-  "generated_thumbnails": 144
+  "sitemap_entries": 191,
+  "build_sha": "777b7448f9ad91772d7161bf8aef24f5939600e0",
+  "generated_at": "2026-12-11T11:10:11.987021+00:00",
+  "generated_thumbnails": 137
 }
