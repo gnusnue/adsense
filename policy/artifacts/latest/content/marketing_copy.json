@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T11:10:12.321178+00:00",
+  "generated_at": "2026-12-12T11:17:41.372014+00:00",
   "input": "/home/runner/work/adsense/adsense/policy/data/canonical/latest/policies.json",
   "output": "/home/runner/work/adsense/adsense/policy/artifacts/latest/content/marketing_copy.json",
   "style": "benefit-first",
-  "total_input_rows": 5392,
+  "total_input_rows": 5397,
   "generated_rows": 200,
   "items": [
     {
@@ -26,17 +26,17 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2027-01-06까지",
-        "days_left": 26
+        "days_left": 25
       }
     },
     {
       "policy_id": "179972",
       "source_title": "서대문청년창업센터 기업입주공간 2027년 상반기 입주기업 모집 공고",
-      "headline": "[마감 D-6] 서울 대학생 지원사업 | 서대문청년창업센터 기업입주공간 2027년 상반기 입주기업 모집 공고",
+      "headline": "[마감 D-5] 서울 대학생 지원사업 | 서대문청년창업센터 기업입주공간 2027년 상반기 입주기업 모집 공고",
       "summary": "「서울특별시 서대문구 청년기본조례」 제14조, 「서울특별시 서대문구 사회적경제 활성화 지원 조례」 제23조에 따라 서대문구가 운영중인 사무공간에 입주할 우수한 청년창업기업 및 사회연대경제기업을 다음과 같이 공모합니다. 대상: 대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-12-11 ~ 2026-12-17.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-6] 대학생 지원 대상·기간 정리",
+        "[마감 D-5] 대학생 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 서대문청년창업센터 기업입주공간 2027년 상반기 입주기업 모집 공고",
         "서울 대학생 신청 전 체크포인트 | 서대문청년창업센터 기업입주공간 2027년 상반기 입주기업 모집 공고"
       ],
@@ -48,8 +48,77 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-6",
-        "days_left": 6
+        "deadline_hook": "마감 D-5",
+        "days_left": 5
+      }
+    },
+    {
+      "policy_id": "179985",
+      "source_title": "국민대학교 AX-Startup 부트캠프 3기 참가자 모집(AI 실무교육)",
+      "headline": "2027-01-05까지: 국민대학교 AX-Startup 부트캠프 3기 참가자 모집(AI 실무교육)",
+      "summary": "국민대학교 글로벌창업벤처대학원 창업학과(참여: 경영대학 AI빅데이터융합경영학과)는 「청년도약 인재양성 부트캠프(실전인재형)」 AX-Startup 부트캠프 3기 교육생을 아래와 같이 모집합니다. 대상: 일반인. 신청 기간: 2026-12-10 ~ 2027-01-05.",
+      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
+      "alternatives": [
+        "[2027-01-05까지] 일반인 지원 대상·기간 정리",
+        "놓치기 쉬운 신청 조건: 국민대학교 AX-Startup 부트캠프 3기 참가자 모집(AI 실무교육)",
+        "서울 일반인 신청 전 체크포인트 | 국민대학교 AX-Startup 부트캠프 3기 참가자 모집(AI 실무교육)"
+      ],
+      "application_period_text": "2026-12-10 ~ 2027-01-05",
+      "status": "active",
+      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179985",
+      "source_org": "교육기관",
+      "meta": {
+        "style": "benefit-first",
+        "used_amount_hook": false,
+        "amount_hook": "",
+        "deadline_hook": "2027-01-05까지",
+        "days_left": 24
+      }
+    },
+    {
+      "policy_id": "179984",
+      "source_title": "[KEA] 2026년도 IoT가전 개발지원 및 데이터 분석 수요기업 모집",
+      "headline": "[2026-12-30까지] 전국 일반기업 지원사업 | [KEA] 2026년도 IoT가전 개발지원 및 데이터 분석 수요기업…",
+      "summary": "가전 기업은 단순한 기능 중심을 넘어 지능형 제품으로의 전환이 필요한 시점입니다. 대상: 일반기업,1인 창조기업. 신청 기간: 2026-12-10 ~ 2026-12-30.",
+      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
+      "alternatives": [
+        "[2026-12-30까지] 일반기업 지원 대상·기간 정리",
+        "놓치기 쉬운 신청 조건: [KEA] 2026년도 IoT가전 개발지원 및 데이터 분석 수요기업 모집",
+        "전국 일반기업 신청 전 체크포인트 | [KEA] 2026년도 IoT가전 개발지원 및 데이터 분석 수요기업 모집"
+      ],
+      "application_period_text": "2026-12-10 ~ 2026-12-30",
+      "status": "active",
+      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179984",
+      "source_org": "민간",
+      "meta": {
+        "style": "benefit-first",
+        "used_amount_hook": false,
+        "amount_hook": "",
+        "deadline_hook": "2026-12-30까지",
+        "days_left": 18
+      }
+    },
+    {
+      "policy_id": "179986",
+      "source_title": "2026년 스타트업 전문 분야 컨설팅 WEEK 참여자 모집",
+      "headline": "청소년 필수 확인: 스타트업 전문 분야 컨설팅 WEEK 참여자 모집 (2026-12-10 ~ 2026-12-16)",
+      "summary": "세무·법률·투자유치/IR 분야 전문가 1:1 컨설팅을 지원하는 「전문 분야 컨설팅 WEEK」 모집 계획을 다음과 같이 공고하오니, 참여를 희망하는 기업은 안내에 따라 신청하시기 바랍니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-12-10 ~ 2026-12-16.",
+      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
+      "alternatives": [
+        "[마감 D-4] 청소년 지원 대상·기간 정리",
+        "놓치기 쉬운 신청 조건: 스타트업 전문 분야 컨설팅 WEEK 참여자 모집",
+        "전국 청소년 신청 전 체크포인트 | 스타트업 전문 분야 컨설팅 WEEK 참여자 모집"
+      ],
+      "application_period_text": "2026-12-10 ~ 2026-12-16",
+      "status": "active",
+      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179986",
+      "source_org": "민간",
+      "meta": {
+        "style": "benefit-first",
+        "used_amount_hook": false,
+        "amount_hook": "",
+        "deadline_hook": "마감 D-4",
+        "days_left": 4
       }
     },
     {
@@ -59,7 +128,7 @@
       "summary": "안녕하세요. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-12-09 ~ 2026-12-16.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-5] 청소년 지원 대상·기간 정리",
+        "[마감 D-4] 청소년 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 2026 GIPA 스마트테크 사업 성과공유회 개최",
         "전국 청소년 신청 전 체크포인트 | 2026 GIPA 스마트테크 사업 성과공유회 개최"
       ],
@@ -71,8 +140,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-5",
-        "days_left": 5
+        "deadline_hook": "마감 D-4",
+        "days_left": 4
       }
     },
     {
@@ -95,7 +164,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-28까지",
-        "days_left": 17
+        "days_left": 16
       }
     },
     {
@@ -105,7 +174,7 @@
       "summary": "서울창업허브 창동에서 서울시립대학교 창업지원단과의 협력 프로그램 기반의 스타트업 역량 강화 1:1 전문가 멘토링을 진행하오니 많은 관심과 참여 바랍니다. 대상: 대학생,일반인,대학,일반기업,1인 창조기업. 신청 기간: 2026-12-09 ~ 2026-12-18.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-7] 대학생 지원 대상·기간 정리",
+        "[마감 D-6] 대학생 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 2026 '글로컬 미래도시 혁신 프로그램' 스타트업 역량 강화 1:1 전문가 멘토링",
         "전국 대학생 신청 전 체크포인트 | 2026 '글로컬 미래도시 혁신 프로그램' 스타트업 역량 강화 1:1 전문…"
       ],
@@ -117,8 +186,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-7",
-        "days_left": 7
+        "deadline_hook": "마감 D-6",
+        "days_left": 6
       }
     },
     {
@@ -128,7 +197,7 @@
       "summary": "(재)관악중소벤처진흥원에서는 「2차 모두의 창업 프로젝트」 아이디어 심사 미선정자와 창업에 관심 있는 일반 참가자를 대상으로 「2026 Startup Re – AI로 다시 만드는 창업 아이디어」를 운영합니다. 대상: 대학생,일반인,대학. 신청 기간: 2026-12-08 ~ 2026-12-13.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 임박 D-2] 대학생 지원 대상·기간 정리",
+        "[마감 임박 D-1] 대학생 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 모두의 창업 재도전 프로그램 2회차 \"Startup Re– AI로 다시 만드는 창업…",
         "서울 대학생 신청 전 체크포인트 | 모두의 창업 재도전 프로그램 2회차 \"Startup Re– AI로 다시 만…"
       ],
@@ -140,8 +209,31 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 임박 D-2",
-        "days_left": 2
+        "deadline_hook": "마감 임박 D-1",
+        "days_left": 1
+      }
+    },
+    {
+      "policy_id": "179983",
+      "source_title": "한국항공대학교 창업보육센터 신규 입주기업 모집 공고(12월 20일까지)",
+      "headline": "경기 한국항공대학교 창업보육센터 신규 입주기업 모집 공고(12월 20일까지) | 지원대상·신청기간 한눈에",
+      "summary": "한국항공대학교 창업보육센터는 우수한 기술과 아이디어를 보유한 신규 입주기업 및 예비 창업자를 모집합니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-12-08 ~ 2026-12-20.",
+      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
+      "alternatives": [
+        "[2주 내 마감] 청소년 지원 대상·기간 정리",
+        "놓치기 쉬운 신청 조건: 한국항공대학교 창업보육센터 신규 입주기업 모집 공고(12월 20일까지)",
+        "경기 청소년 신청 전 체크포인트 | 한국항공대학교 창업보육센터 신규 입주기업 모집 공고(12월 20일까지)"
+      ],
+      "application_period_text": "2026-12-08 ~ 2026-12-20",
+      "status": "active",
+      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179983",
+      "source_org": "교육기관",
+      "meta": {
+        "style": "benefit-first",
+        "used_amount_hook": false,
+        "amount_hook": "",
+        "deadline_hook": "2주 내 마감",
+        "days_left": 8
       }
     },
     {
@@ -164,7 +256,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-27까지",
-        "days_left": 16
+        "days_left": 15
       }
     },
     {
@@ -187,7 +279,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2주 내 마감",
-        "days_left": 10
+        "days_left": 9
       }
     },
     {
@@ -210,7 +302,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2주 내 마감",
-        "days_left": 9
+        "days_left": 8
       }
     },
     {
@@ -220,7 +312,7 @@
       "summary": "대전광역시 서구 청년창업지원센터에서는 대전 서구의 청년 창업자 및 예비창업자에게 안정적인 창업 활동을 위한 공간 제공 및 창업 초기 기업의 지속 성장 기여를 위해 다음과 같이 신규 입주기업 및 예비창업자를 모집하오니 많은 관심과 참여 바랍니다. 대상: 대학생,일반인,대학,일반기업,1인 창조기업. 신청 기간: 2026-12-07 ~ 2026-12-18.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-7] 대학생 지원 대상·기간 정리",
+        "[마감 D-6] 대학생 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 대전광역시 서구 청년창업지원센터 입주기업 1차 모집 공고",
         "대전 대학생 신청 전 체크포인트 | 대전광역시 서구 청년창업지원센터 입주기업 1차 모집 공고"
       ],
@@ -232,8 +324,31 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-7",
-        "days_left": 7
+        "deadline_hook": "마감 D-6",
+        "days_left": 6
+      }
+    },
+    {
+      "policy_id": "179979",
+      "source_title": "2026 디캠프 배치 10기 모집 공고",
+      "headline": "[2027-01-05까지] 300억 원 혜택 가능? 2026 디캠프 배치 10기 모집 공고",
+      "summary": "좋은 시작을 넘어 위대한 기업을 향해. 대상: 일반기업,1인 창조기업. 신청 기간: 2026-12-07 ~ 2027-01-05.",
+      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
+      "alternatives": [
+        "[2027-01-05까지] 일반기업 지원 대상·기간 정리",
+        "300억 원 혜택, 놓치기 쉬운 신청 조건: 2026 디캠프 배치 10기 모집 공고",
+        "전국 일반기업 신청 전 체크포인트 | 2026 디캠프 배치 10기 모집 공고"
+      ],
+      "application_period_text": "2026-12-07 ~ 2027-01-05",
+      "status": "active",
+      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179979",
+      "source_org": "민간",
+      "meta": {
+        "style": "benefit-first",
+        "used_amount_hook": true,
+        "amount_hook": "300억 원",
+        "deadline_hook": "2027-01-05까지",
+        "days_left": 24
       }
     },
     {
@@ -256,7 +371,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2주 내 마감",
-        "days_left": 10
+        "days_left": 9
       }
     },
     {
@@ -279,17 +394,17 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
       "policy_id": "179964",
       "source_title": "2026 극지 데이터 융합 스케일업' 최종 데모데이 참관객 모집 공고",
-      "headline": "[마감 D-5] 전국 청소년 지원사업 | 2026 극지 데이터 융합 스케일업' 최종 데모데이 참관객 모집 공고",
+      "headline": "[마감 D-4] 전국 청소년 지원사업 | 2026 극지 데이터 융합 스케일업' 최종 데모데이 참관객 모집 공고",
       "summary": "[2026 극지 데이터 융합 스케일업] 프로그램에 참여한 10개 스타트업의 실증(PoC) 성과와 새로운 사업화 가능성을 선보이는 최종 데모데이에 여러분을 초대합니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-12-05 ~ 2026-12-16.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-5] 청소년 지원 대상·기간 정리",
+        "[마감 D-4] 청소년 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 2026 극지 데이터 융합 스케일업' 최종 데모데이 참관객 모집 공고",
         "전국 청소년 신청 전 체크포인트 | 2026 극지 데이터 융합 스케일업' 최종 데모데이 참관객 모집 공고"
       ],
@@ -301,8 +416,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-5",
-        "days_left": 5
+        "deadline_hook": "마감 D-4",
+        "days_left": 4
       }
     },
     {
@@ -312,7 +427,7 @@
       "summary": "도봉구 청년창업센터와 함께 꿈꾸는 미래를 만들어갈 청년 창업가를 선발하고자 하오니 많은 관심과 지원 바랍니다. 대상: 대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-12-04 ~ 2026-12-17.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-6] 대학생 지원 대상·기간 정리",
+        "[마감 D-5] 대학생 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: [도봉구청년창업센터] 2027년 신규 입주기업 모집",
         "서울 대학생 신청 전 체크포인트 | [도봉구청년창업센터] 2027년 신규 입주기업 모집"
       ],
@@ -324,18 +439,18 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-6",
-        "days_left": 6
+        "deadline_hook": "마감 D-5",
+        "days_left": 5
       }
     },
     {
       "policy_id": "179961",
       "source_title": "2026년 강북창업지원센터 12월 창업상담 프로그램 참가자 모집",
-      "headline": "마감 D-5: 강북창업지원센터 12월 창업상담 프로그램 참가자 모집",
+      "headline": "마감 D-4: 강북창업지원센터 12월 창업상담 프로그램 참가자 모집",
       "summary": "강북청년창업마루·강북창업지원센터에서 창업에 관심 있는 일반인 및 예비창업자를 대상으로 「선배에게 묻다」 1:1 창업상담 프로그램을 진행합니다. 대상: 청소년,대학생,일반인. 신청 기간: 2026-12-04 ~ 2026-12-16.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-5] 청소년 지원 대상·기간 정리",
+        "[마감 D-4] 청소년 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 강북창업지원센터 12월 창업상담 프로그램 참가자 모집",
         "전국 청소년 신청 전 체크포인트 | 강북창업지원센터 12월 창업상담 프로그램 참가자 모집"
       ],
@@ -347,8 +462,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-5",
-        "days_left": 5
+        "deadline_hook": "마감 D-4",
+        "days_left": 4
       }
     },
     {
@@ -371,7 +486,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2주 내 마감",
-        "days_left": 12
+        "days_left": 11
       }
     },
     {
@@ -381,7 +496,7 @@
       "summary": "창업기업의 지속가능한 성장과 위기대응 역량 강화를 위한 「창업기업 ESG 경영전략 및 위기관리 무료 특강」을 다음과 같이 공고하오니, 참여를 희망하는 기업의 많은 관심과 신청 바랍니다. 대상: 일반기업,1인 창조기업. 신청 기간: 2026-12-04 ~ 2026-12-15.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-4] 일반기업 지원 대상·기간 정리",
+        "[마감 임박 D-3] 일반기업 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 창업기업 ESC 경영전략 및 위기관리 무료 특강",
         "충북 일반기업 신청 전 체크포인트 | 창업기업 ESC 경영전략 및 위기관리 무료 특강"
       ],
@@ -393,18 +508,18 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-4",
-        "days_left": 4
+        "deadline_hook": "마감 임박 D-3",
+        "days_left": 3
       }
     },
     {
       "policy_id": "179960",
       "source_title": "2026년 서울형 R&D 성과공유회 개최 안내",
-      "headline": "[마감 D-6] 서울 청소년 지원사업 | 서울형 R&D 성과공유회 개최 안내",
+      "headline": "[마감 D-5] 서울 청소년 지원사업 | 서울형 R&D 성과공유회 개최 안내",
       "summary": "2026년 서울형 R&D 성과공유회 및 2027년 서울형 R&D 추진계획 사전 안내 행사를 공고하니 참여를 희망하시는 분께서는 안내에 따라 신청하여 주시기 바랍니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-12-04 ~ 2026-12-17.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-6] 청소년 지원 대상·기간 정리",
+        "[마감 D-5] 청소년 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 서울형 R&D 성과공유회 개최 안내",
         "서울 청소년 신청 전 체크포인트 | 서울형 R&D 성과공유회 개최 안내"
       ],
@@ -416,8 +531,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-6",
-        "days_left": 6
+        "deadline_hook": "마감 D-5",
+        "days_left": 5
       }
     },
     {
@@ -427,7 +542,7 @@
       "summary": "중랑구에서 운영하는 중랑창업지원센터(신내동 SK V1지식산업센터 내 위치)에 입주할 역량 있는 (예비)창업자를 아래와 같이 모집합니다. 대상: 대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-12-04 ~ 2026-12-18.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-7] 대학생 지원 대상·기간 정리",
+        "[마감 D-6] 대학생 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 2027 상반기 중랑창업지원센터 신규 입주기업 모집",
         "전국 대학생 신청 전 체크포인트 | 2027 상반기 중랑창업지원센터 신규 입주기업 모집"
       ],
@@ -439,8 +554,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-7",
-        "days_left": 7
+        "deadline_hook": "마감 D-6",
+        "days_left": 6
       }
     },
     {
@@ -450,7 +565,7 @@
       "summary": "예비창업자 및 창업기업의 성장과 경쟁력 강화를 위한 「2027년 창업 및 충북지역기업지원사업설명회」를 개최하오니 관심 있는 분들의 많은 참여 바랍니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-12-04 ~ 2026-12-16.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-5] 청소년 지원 대상·기간 정리",
+        "[마감 D-4] 청소년 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 창업 및 충북지역기업지원사업설명회",
         "전국 청소년 신청 전 체크포인트 | 창업 및 충북지역기업지원사업설명회"
       ],
@@ -462,18 +577,18 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-5",
-        "days_left": 5
+        "deadline_hook": "마감 D-4",
+        "days_left": 4
       }
     },
     {
       "policy_id": "179948",
       "source_title": "[유디임팩트] 2026 언더우먼 임팩트 커뮤니티 6기 Global 트랙 참여기업 모집",
-      "headline": "[마감 임박 D-2] 전국 일반기업 지원사업 | [유디임팩트] 2026 언더우먼 임팩트 커뮤니티 6기 Global 트랙…",
+      "headline": "[마감 임박 D-1] 전국 일반기업 지원사업 | [유디임팩트] 2026 언더우먼 임팩트 커뮤니티 6기 Global 트랙…",
       "summary": "유디임팩트와 까르띠에 여성 창업 이니셔티브(CWI)가 함께하는 ‘언더우먼 임팩트 커뮤니티 6기 Global 트랙’ 참여기업을 모집합니다. 대상: 일반기업. 신청 기간: 2026-12-03 ~ 2026-12-13.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 임박 D-2] 일반기업 지원 대상·기간 정리",
+        "[마감 임박 D-1] 일반기업 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: [유디임팩트] 2026 언더우먼 임팩트 커뮤니티 6기 Global 트랙 참여기업 모집",
         "전국 일반기업 신청 전 체크포인트 | [유디임팩트] 2026 언더우먼 임팩트 커뮤니티 6기 Global 트랙…"
       ],
@@ -485,8 +600,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 임박 D-2",
-        "days_left": 2
+        "deadline_hook": "마감 임박 D-1",
+        "days_left": 1
       }
     },
     {
@@ -496,7 +611,7 @@
       "summary": "경기창업혁신공간 서부권에서는 스타트업의 성장 역량 강화와 전문가와의 교류 활성화를 위해 브라운백 네트워킹 프로그램 「스담스담」을 운영하고 있습니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-12-03 ~ 2026-12-13.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 임박 D-2] 청소년 지원 대상·기간 정리",
+        "[마감 임박 D-1] 청소년 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 경기창업혁신공간 서부권 「스담스담」(오픈 네트워킹) 5회차",
         "경기 청소년 신청 전 체크포인트 | 경기창업혁신공간 서부권 「스담스담」(오픈 네트워킹) 5회차"
       ],
@@ -508,8 +623,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 임박 D-2",
-        "days_left": 2
+        "deadline_hook": "마감 임박 D-1",
+        "days_left": 1
       }
     },
     {
@@ -532,7 +647,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -542,7 +657,7 @@
       "summary": "(사)한국중소기업발전협회의 2026년 「벤처확인 도전기업」인증 획득 가능성 진단 평가 신청기업 모집 시행계획을 다음과 같이 공고하오니, 동 사업에 참여하여 지원을 받고자 하는 기업은 안내에 따라 신청하시기 바랍니다. 대상: 대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-12-03 ~ 2026-12-18.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-7] 대학생 지원 대상·기간 정리",
+        "[마감 D-6] 대학생 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 「벤처확인 도전기업」인증 획득 가능성 진단 평가 신청기업 모집",
         "전국 대학생 신청 전 체크포인트 | 「벤처확인 도전기업」인증 획득 가능성 진단 평가 신청기업 모집"
       ],
@@ -554,8 +669,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-7",
-        "days_left": 7
+        "deadline_hook": "마감 D-6",
+        "days_left": 6
       }
     },
     {
@@ -578,7 +693,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2주 내 마감",
-        "days_left": 13
+        "days_left": 12
       }
     },
     {
@@ -601,7 +716,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2027-01-05까지",
-        "days_left": 25
+        "days_left": 24
       }
     },
     {
@@ -611,7 +726,7 @@
       "summary": "글로벌 공급망 다변화 및 기업의 해외시장 진출을 지원하기 위해 「2026년 수출상담회」를 개최하오니, 참여를 희망하는 기업은 안내에 따라 신청하여 주시기 바랍니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-12-03 ~ 2026-12-15.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-4] 청소년 지원 대상·기간 정리",
+        "[마감 임박 D-3] 청소년 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 2026 창업보육센터·충북지방중소벤처기업청 수출상담회 안내",
         "전국 청소년 신청 전 체크포인트 | 2026 창업보육센터·충북지방중소벤처기업청 수출상담회 안내"
       ],
@@ -623,31 +738,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-4",
-        "days_left": 4
-      }
-    },
-    {
-      "policy_id": "179943",
-      "source_title": "2026년 국토교통 창업지원센터 입주기업 추가 모집공고",
-      "headline": "전국 국토교통 창업지원센터 입주기업 추가 모집공고 | 지원대상·신청기간 한눈에",
-      "summary": "국토교통부와 국토교통과학기술진흥원에서는 국토교통 분야 혁신기술 보유 기업을 맞춤형 지원하기 위하여 운영 중인 ‘국토교통 창업지원센터’에 입주할 기업을 모집하오니 많은 신청 바랍니다. 대상: 일반기업. 신청 기간: 2026-12-02 ~ 2026-12-11.",
-      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
-      "alternatives": [
-        "[마감 임박 D-0] 일반기업 지원 대상·기간 정리",
-        "놓치기 쉬운 신청 조건: 국토교통 창업지원센터 입주기업 추가 모집공고",
-        "전국 일반기업 신청 전 체크포인트 | 국토교통 창업지원센터 입주기업 추가 모집공고"
-      ],
-      "application_period_text": "2026-12-02 ~ 2026-12-11",
-      "status": "active",
-      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179943",
-      "source_org": "공공기관",
-      "meta": {
-        "style": "benefit-first",
-        "used_amount_hook": false,
-        "amount_hook": "",
-        "deadline_hook": "마감 임박 D-0",
-        "days_left": 0
+        "deadline_hook": "마감 임박 D-3",
+        "days_left": 3
       }
     },
     {
@@ -670,7 +762,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2주 내 마감",
-        "days_left": 12
+        "days_left": 11
       }
     },
     {
@@ -693,7 +785,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2주 내 마감",
-        "days_left": 9
+        "days_left": 8
       }
     },
     {
@@ -703,7 +795,7 @@
       "summary": "문경시농업기술센터가 주관하고 문경대학교산학협력단이 참여하여 운영하는 『문경시 1인 창조기업 지원센터』에서는 아래와 같이 신규 입주기업을 모집하오니 창의적인 아이디어를 보유한 (예비)창업자 분들의 많은 신청 바랍니다. 대상: 대학생,일반인,1인 창조기업. 신청 기간: 2026-12-01 ~ 2026-12-14.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 임박 D-3] 대학생 지원 대상·기간 정리",
+        "[마감 임박 D-2] 대학생 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 문경시 1인 창조기업 지원센터 입주기업 모집 공고",
         "경북 대학생 신청 전 체크포인트 | 문경시 1인 창조기업 지원센터 입주기업 모집 공고"
       ],
@@ -715,8 +807,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 임박 D-3",
-        "days_left": 3
+        "deadline_hook": "마감 임박 D-2",
+        "days_left": 2
       }
     },
     {
@@ -739,7 +831,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -762,7 +854,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -785,7 +877,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -808,53 +900,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2주 내 마감",
-        "days_left": 10
-      }
-    },
-    {
-      "policy_id": "179923",
-      "source_title": "2027. 마을·청년 공유 플랫폼 어썸332st 카페 창업팀 모집",
-      "headline": "경기 2027. 마을·청년 공유 플랫폼 어썸332st 카페 창업팀 모집 | 지원대상·신청기간 한눈에",
-      "summary": "성남시청소년청년재단 중원유스센터애서는 카페 창업을 희망하는 청년들이 실제 운영 경험을 통해 비즈니스 역량을 키우고 성공적인 자립 기반을 마련하는데 목적이 있습니다. 대상: 일반인. 신청 기간: 2026-12-01 ~ 2026-12-11.",
-      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
-      "alternatives": [
-        "[마감 임박 D-0] 일반인 지원 대상·기간 정리",
-        "놓치기 쉬운 신청 조건: 2027. 마을·청년 공유 플랫폼 어썸332st 카페 창업팀 모집",
-        "경기 일반인 신청 전 체크포인트 | 2027. 마을·청년 공유 플랫폼 어썸332st 카페 창업팀 모집"
-      ],
-      "application_period_text": "2026-12-01 ~ 2026-12-11",
-      "status": "active",
-      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179923",
-      "source_org": "공공기관",
-      "meta": {
-        "style": "benefit-first",
-        "used_amount_hook": false,
-        "amount_hook": "",
-        "deadline_hook": "마감 임박 D-0",
-        "days_left": 0
-      }
-    },
-    {
-      "policy_id": "179932",
-      "source_title": "고려대기술지주(주) 판교인큐베이팅센터 입주기업 모집공고",
-      "headline": "[마감 임박 D-0] 전국 청소년 지원사업 | 고려대기술지주(주) 판교인큐베이팅센터 입주기업 모집공고",
-      "summary": "고려대학교기술지주는 판교지역에 신규 보육공간을 확보하고, 우수 기업의 입주 및 성장을 지원하고자 입주기업을 모집합니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-12-01 ~ 2026-12-11.",
-      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
-      "alternatives": [
-        "[마감 임박 D-0] 청소년 지원 대상·기간 정리",
-        "놓치기 쉬운 신청 조건: 고려대기술지주(주) 판교인큐베이팅센터 입주기업 모집공고",
-        "전국 청소년 신청 전 체크포인트 | 고려대기술지주(주) 판교인큐베이팅센터 입주기업 모집공고"
-      ],
-      "application_period_text": "2026-12-01 ~ 2026-12-11",
-      "status": "active",
-      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179932",
-      "source_org": "민간",
-      "meta": {
-        "style": "benefit-first",
-        "used_amount_hook": false,
-        "amount_hook": "",
-        "deadline_hook": "마감 임박 D-0",
-        "days_left": 0
+        "days_left": 9
       }
     },
     {
@@ -877,7 +923,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -900,17 +946,17 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
       "policy_id": "179893",
       "source_title": "2030 해외창업 아카데미",
-      "headline": "마감 D-7: 2030 해외창업 아카데미",
+      "headline": "마감 D-6: 2030 해외창업 아카데미",
       "summary": "한국시장경제진흥원(KIMEP)에서 해외 창업을 꿈꾸는 내국인 청년과 외국인 유학생을 위한 「2030 해외창업 아카데미 1기」 교육생 모집 계획을 다음과 같이 공고하오니, 참여를 희망하는 분은 안내에 따라 신청하시기 바랍니다. 대상: 대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-12-01 ~ 2026-12-18.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-7] 대학생 지원 대상·기간 정리",
+        "[마감 D-6] 대학생 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 2030 해외창업 아카데미",
         "전국 대학생 신청 전 체크포인트 | 2030 해외창업 아카데미"
       ],
@@ -922,8 +968,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-7",
-        "days_left": 7
+        "deadline_hook": "마감 D-6",
+        "days_left": 6
       }
     },
     {
@@ -946,7 +992,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2027-01-03까지",
-        "days_left": 23
+        "days_left": 22
       }
     },
     {
@@ -956,7 +1002,7 @@
       "summary": "(사)한국중소기업발전협회의 2026년 특허출원·등록 비용 바우처 지원사업 시행계획을 다음과 같이 공고하오니, 동 사업에 참여하여 지원을 받고자 하는 기업은 안내에 따라 신청하시기 바랍니다. 대상: 대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-12-01 ~ 2026-12-15.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-4] 대학생 지원 대상·기간 정리",
+        "[마감 임박 D-3] 대학생 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 특허출원·등록 비용 바우처 지원사업 18차(하반기 11차)",
         "전국 대학생 신청 전 체크포인트 | 특허출원·등록 비용 바우처 지원사업 18차(하반기 11차)"
       ],
@@ -968,18 +1014,18 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-4",
-        "days_left": 4
+        "deadline_hook": "마감 임박 D-3",
+        "days_left": 3
       }
     },
     {
       "policy_id": "179917",
       "source_title": "26년 12월 스타트업 언론 홍보 지원사업 참가사 모집 공고(1차)",
-      "headline": "마감 D-4: 26년 12월 스타트업 언론 홍보 지원사업 참가사 모집 공고(1차)",
+      "headline": "마감 임박 D-3: 26년 12월 스타트업 언론 홍보 지원사업 참가사 모집 공고(1차)",
       "summary": "스타트업 전문 매체 『스타트업데일리』에서 홍보에 어려움을 겪는 예비창업자/스타트업의 홍보 지원을 위해 다음과 같이 공고하오니 많은 참여 바랍니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-12-01 ~ 2026-12-15.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-4] 청소년 지원 대상·기간 정리",
+        "[마감 임박 D-3] 청소년 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 26년 12월 스타트업 언론 홍보 지원사업 참가사 모집 공고(1차)",
         "전국 청소년 신청 전 체크포인트 | 26년 12월 스타트업 언론 홍보 지원사업 참가사 모집 공고(1차)"
       ],
@@ -991,18 +1037,18 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-4",
-        "days_left": 4
+        "deadline_hook": "마감 임박 D-3",
+        "days_left": 3
       }
     },
     {
       "policy_id": "179952",
       "source_title": "2027년 서울영커리언스 인턴십 참여기업 모집",
-      "headline": "[마감 D-7] 서울 대학생 지원사업 | 서울영커리언스 인턴십 참여기업 모집",
+      "headline": "[마감 D-6] 서울 대학생 지원사업 | 서울영커리언스 인턴십 참여기업 모집",
       "summary": "서울시에서는 현장실습학기제와 연계하여 청년층에게 재학단계부터 일경험 제공 및 직무역량 향상을 도모하고, 기업에는 잠재력 있는 청년 인재를 연계하기 위해 아래와 같이 ｢2027년 서울영커리언스 인턴십｣ 참여기업(사업장, 단체)을 모집합니다. 대상: 대학생,일반기업. 신청 기간: 2026-11-30 ~ 2026-12-18.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-7] 대학생 지원 대상·기간 정리",
+        "[마감 D-6] 대학생 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 서울영커리언스 인턴십 참여기업 모집",
         "서울 대학생 신청 전 체크포인트 | 서울영커리언스 인턴십 참여기업 모집"
       ],
@@ -1014,31 +1060,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-7",
-        "days_left": 7
-      }
-    },
-    {
-      "policy_id": "179916",
-      "source_title": "2027년 DDM 청년창업센터 유니콘 신규 입주기업 모집",
-      "headline": "[마감 임박 D-0] 서울 대학생 지원사업 | DDM 청년창업센터 유니콘 신규 입주기업 모집",
-      "summary": "청년이 중심이 되는 DDM 청년창업센터 유니콘 저희와 함께 꿈을 향해 나아갈 입주기업을 모집하오니 많은 관심과 참여 바랍니다. 대상: 대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-30 ~ 2026-12-11.",
-      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
-      "alternatives": [
-        "[마감 임박 D-0] 대학생 지원 대상·기간 정리",
-        "놓치기 쉬운 신청 조건: DDM 청년창업센터 유니콘 신규 입주기업 모집",
-        "서울 대학생 신청 전 체크포인트 | DDM 청년창업센터 유니콘 신규 입주기업 모집"
-      ],
-      "application_period_text": "2026-11-30 ~ 2026-12-11",
-      "status": "active",
-      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179916",
-      "source_org": "교육기관",
-      "meta": {
-        "style": "benefit-first",
-        "used_amount_hook": false,
-        "amount_hook": "",
-        "deadline_hook": "마감 임박 D-0",
-        "days_left": 0
+        "deadline_hook": "마감 D-6",
+        "days_left": 6
       }
     },
     {
@@ -1061,30 +1084,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2027-01-12까지",
-        "days_left": 32
-      }
-    },
-    {
-      "policy_id": "179918",
-      "source_title": "[부산대학교병원] 「2026년 의료·헬스케어 스타트업 인큐베이터 사업 」기술닥터 프로그램 모집 공고(재공고)",
-      "headline": "청소년 필수 확인: [부산대학교병원] 「2026년 의료·헬스케어 스타트업 인큐베이터 사업 」기술닥터 프로그램 모집 공고(…",
-      "summary": "「의료·헬스케어 스타트업 인큐베이터 조성사업」의 일환으로, 의료·헬스케어 분야 기업의 현장 애로사항을 해소하고 기업경쟁력을 높이기 위해 기술닥터(전문가컨설팅) 프로그램 참여 기업을 다음과 같이 모집하오니 많은 관심과 참여 바랍니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-30 ~ 2026-12-11.",
-      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
-      "alternatives": [
-        "[마감 임박 D-0] 청소년 지원 대상·기간 정리",
-        "놓치기 쉬운 신청 조건: [부산대학교병원] 「2026년 의료·헬스케어 스타트업 인큐베이터 사업 」기술닥터 프로…",
-        "부산 청소년 신청 전 체크포인트 | [부산대학교병원] 「2026년 의료·헬스케어 스타트업 인큐베이터 사업 」기…"
-      ],
-      "application_period_text": "2026-11-30 ~ 2026-12-11",
-      "status": "active",
-      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179918",
-      "source_org": "공공기관",
-      "meta": {
-        "style": "benefit-first",
-        "used_amount_hook": false,
-        "amount_hook": "",
-        "deadline_hook": "마감 임박 D-0",
-        "days_left": 0
+        "days_left": 31
       }
     },
     {
@@ -1094,7 +1094,7 @@
       "summary": "우수한 기술과 참신한 아이디어를 보유한 창업 초기 기업 및 (예비) 창업자를 대상으로 체계적인 인큐베이팅을 통하여 성장 가능성이 높은 강남형 유니콘 기업으로 육성하고자 신규 입주기업을 아래와 같이 공개 모집하오니 관심 있는 기업의 많은 신청 바랍니다. 대상: 대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-30 ~ 2026-12-13.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 임박 D-2] 대학생 지원 대상·기간 정리",
+        "[마감 임박 D-1] 대학생 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: [강남넥스트허브] 2026 강남 넥스트허브 9회차 신규입주기업 모집",
         "서울 대학생 신청 전 체크포인트 | [강남넥스트허브] 2026 강남 넥스트허브 9회차 신규입주기업 모집"
       ],
@@ -1106,8 +1106,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 임박 D-2",
-        "days_left": 2
+        "deadline_hook": "마감 임박 D-1",
+        "days_left": 1
       }
     },
     {
@@ -1130,7 +1130,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2027-01-12까지",
-        "days_left": 32
+        "days_left": 31
       }
     },
     {
@@ -1140,7 +1140,7 @@
       "summary": "헥토파이낸셜과 씨엔티테크가 함께하는 오픈이노베이션 밋업 프로그램에 참여할 유망 창업기업을 모집합니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-30 ~ 2026-12-14.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 임박 D-3] 청소년 지원 대상·기간 정리",
+        "[마감 임박 D-2] 청소년 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 초기창업패키지 헥토파이낸셜 오픈이노베이션 밋업 참가기업 모집공고",
         "전국 청소년 신청 전 체크포인트 | 초기창업패키지 헥토파이낸셜 오픈이노베이션 밋업 참가기업 모집공고"
       ],
@@ -1152,8 +1152,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 임박 D-3",
-        "days_left": 3
+        "deadline_hook": "마감 임박 D-2",
+        "days_left": 2
       }
     },
     {
@@ -1176,7 +1176,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2027-03-01까지",
-        "days_left": 80
+        "days_left": 79
       }
     },
     {
@@ -1199,7 +1199,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2주 내 마감",
-        "days_left": 11
+        "days_left": 10
       }
     },
     {
@@ -1222,40 +1222,17 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2주 내 마감",
-        "days_left": 12
-      }
-    },
-    {
-      "policy_id": "179878",
-      "source_title": "2026년 서울창업센터 관악 하반기 입주기업 모집",
-      "headline": "대학생 필수 확인: 서울창업센터 관악 하반기 입주기업 모집 (2026-11-26 ~ 2026-12-11)",
-      "summary": "안녕하십니까. 대상: 대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-26 ~ 2026-12-11.",
-      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
-      "alternatives": [
-        "[마감 임박 D-0] 대학생 지원 대상·기간 정리",
-        "놓치기 쉬운 신청 조건: 서울창업센터 관악 하반기 입주기업 모집",
-        "전국 대학생 신청 전 체크포인트 | 서울창업센터 관악 하반기 입주기업 모집"
-      ],
-      "application_period_text": "2026-11-26 ~ 2026-12-11",
-      "status": "active",
-      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179878",
-      "source_org": "공공기관",
-      "meta": {
-        "style": "benefit-first",
-        "used_amount_hook": false,
-        "amount_hook": "",
-        "deadline_hook": "마감 임박 D-0",
-        "days_left": 0
+        "days_left": 11
       }
     },
     {
       "policy_id": "179905",
       "source_title": "2026년 제2차 공간정보 창업지원센터 입주기업 모집공고",
-      "headline": "마감 임박 D-2: 제2차 공간정보 창업지원센터 입주기업 모집공고",
+      "headline": "마감 임박 D-1: 제2차 공간정보 창업지원센터 입주기업 모집공고",
       "summary": "국토교통부와 한국국토정보공사는 「공간정보산업 진흥법」제16조의2에 따라 공간정보 분야 중소·창업기업을 지원하고 있습니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-26 ~ 2026-12-13.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 임박 D-2] 청소년 지원 대상·기간 정리",
+        "[마감 임박 D-1] 청소년 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 제2차 공간정보 창업지원센터 입주기업 모집공고",
         "전국 청소년 신청 전 체크포인트 | 제2차 공간정보 창업지원센터 입주기업 모집공고"
       ],
@@ -1267,8 +1244,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 임박 D-2",
-        "days_left": 2
+        "deadline_hook": "마감 임박 D-1",
+        "days_left": 1
       }
     },
     {
@@ -1291,17 +1268,17 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2주 내 마감",
-        "days_left": 10
+        "days_left": 9
       }
     },
     {
       "policy_id": "179888",
       "source_title": "2026 AI 솔루션 세미나 - AI 트랜스포메이션 전략",
-      "headline": "[마감 D-6] 서울 청소년 지원사업 | 2026 AI 솔루션 세미나 - AI 트랜스포메이션 전략",
+      "headline": "[마감 D-5] 서울 청소년 지원사업 | 2026 AI 솔루션 세미나 - AI 트랜스포메이션 전략",
       "summary": "AI 기반 서비스 고도화 및 사업화 전략과 업무 프로세스 혁신 방안을 공유하고, 스타트업의 AI 활용 역량 강화를 지원하기 위해「2026 AI 솔루션 세미나」를 개최합니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-25 ~ 2026-12-17.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-6] 청소년 지원 대상·기간 정리",
+        "[마감 D-5] 청소년 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 2026 AI 솔루션 세미나 - AI 트랜스포메이션 전략",
         "서울 청소년 신청 전 체크포인트 | 2026 AI 솔루션 세미나 - AI 트랜스포메이션 전략"
       ],
@@ -1313,8 +1290,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-6",
-        "days_left": 6
+        "deadline_hook": "마감 D-5",
+        "days_left": 5
       }
     },
     {
@@ -1337,30 +1314,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-28까지",
-        "days_left": 17
-      }
-    },
-    {
-      "policy_id": "179860",
-      "source_title": "2026년 3차 포텐셜씨드(Potential Seed) 경작형 프로그램 참여기업 모집 공고",
-      "headline": "[마감 임박 D-0] 전국 청소년 지원사업 | 3차 포텐셜씨드(Potential Seed) 경작형 프로그램 참여기업 모집…",
-      "summary": "울산창조경제혁신센터에서는 『2026년 3차 포텐셜 씨드(Potential Seed) 경작형 프로그램』의 참여기업 모집을 다음과 같이 공고하오니 전국 유망 스타트업의 많은 참여 바랍니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-23 ~ 2026-12-11.",
-      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
-      "alternatives": [
-        "[마감 임박 D-0] 청소년 지원 대상·기간 정리",
-        "놓치기 쉬운 신청 조건: 3차 포텐셜씨드(Potential Seed) 경작형 프로그램 참여기업 모집 공고",
-        "전국 청소년 신청 전 체크포인트 | 3차 포텐셜씨드(Potential Seed) 경작형 프로그램 참여기업 모집…"
-      ],
-      "application_period_text": "2026-11-23 ~ 2026-12-11",
-      "status": "active",
-      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179860",
-      "source_org": "공공기관",
-      "meta": {
-        "style": "benefit-first",
-        "used_amount_hook": false,
-        "amount_hook": "",
-        "deadline_hook": "마감 임박 D-0",
-        "days_left": 0
+        "days_left": 16
       }
     },
     {
@@ -1370,7 +1324,7 @@
       "summary": "엔터테인먼트 분야에서 일본 진출과 투자 유치를 준비하는 스타트업을 모집합니다. 대상: 일반기업. 신청 기간: 2026-11-23 ~ 2026-12-14.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 임박 D-3] 일반기업 지원 대상·기간 정리",
+        "[마감 임박 D-2] 일반기업 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: dcamp global Gateway x GENDA Capital",
         "전국 일반기업 신청 전 체크포인트 | dcamp global Gateway x GENDA Capital"
       ],
@@ -1382,8 +1336,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 임박 D-3",
-        "days_left": 3
+        "deadline_hook": "마감 임박 D-2",
+        "days_left": 2
       }
     },
     {
@@ -1406,53 +1360,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
-      }
-    },
-    {
-      "policy_id": "179875",
-      "source_title": "2026년 3차 서울 AI 허브 신규 입주기업 모집",
-      "headline": "서울 3차 서울 AI 허브 신규 입주기업 모집 | 지원대상·신청기간 한눈에",
-      "summary": "서울시에서 설립하고 서울대학교 공학연구원이 운영하고 있는 「서울 AI 허브」에서는 사무공간 제공 및 성장 지원 사업을 통하여 기업이 스케일업할 수 있도록 인공지능 분야 우수기업을 모집합니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-23 ~ 2026-12-11.",
-      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
-      "alternatives": [
-        "[마감 임박 D-0] 청소년 지원 대상·기간 정리",
-        "놓치기 쉬운 신청 조건: 3차 서울 AI 허브 신규 입주기업 모집",
-        "서울 청소년 신청 전 체크포인트 | 3차 서울 AI 허브 신규 입주기업 모집"
-      ],
-      "application_period_text": "2026-11-23 ~ 2026-12-11",
-      "status": "active",
-      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179875",
-      "source_org": "교육기관",
-      "meta": {
-        "style": "benefit-first",
-        "used_amount_hook": false,
-        "amount_hook": "",
-        "deadline_hook": "마감 임박 D-0",
-        "days_left": 0
-      }
-    },
-    {
-      "policy_id": "179863",
-      "source_title": "경기과학기술대학교 창업보육센터 입주기업 모집 10차",
-      "headline": "경기 경기과학기술대학교 창업보육센터 입주기업 모집 10차 | 지원대상·신청기간 한눈에",
-      "summary": "경기과학기술대학교 창업보육센터에서는 창업기업의 사업화 성공을 지원하고자 다음과 같이 신규입주기업을 모집합니다. 대상: 대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-23 ~ 2026-12-11.",
-      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
-      "alternatives": [
-        "[마감 임박 D-0] 대학생 지원 대상·기간 정리",
-        "놓치기 쉬운 신청 조건: 경기과학기술대학교 창업보육센터 입주기업 모집 10차",
-        "경기 대학생 신청 전 체크포인트 | 경기과학기술대학교 창업보육센터 입주기업 모집 10차"
-      ],
-      "application_period_text": "2026-11-23 ~ 2026-12-11",
-      "status": "active",
-      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179863",
-      "source_org": "교육기관",
-      "meta": {
-        "style": "benefit-first",
-        "used_amount_hook": false,
-        "amount_hook": "",
-        "deadline_hook": "마감 임박 D-0",
-        "days_left": 0
+        "days_left": 19
       }
     },
     {
@@ -1462,7 +1370,7 @@
       "summary": "서울특별시, 한국자산관리공사 등의 공동협력으로 설립된 서울소셜벤처허브는 사회문제 해결을 위한 혁신적인 비즈니스 모델을 보유한 소셜벤처의 안정적인 성장과 지속가능한 사업화를 지원하고자 신규 입주기업을 모집합니다. 대상: 일반기업. 신청 기간: 2026-11-20 ~ 2026-12-13.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 임박 D-2] 일반기업 지원 대상·기간 정리",
+        "[마감 임박 D-1] 일반기업 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: [서울소셜벤처허브] 2027년 서울소셜벤처허브 1차 신규 입주기업 모집",
         "서울 일반기업 신청 전 체크포인트 | [서울소셜벤처허브] 2027년 서울소셜벤처허브 1차 신규 입주기업 모집"
       ],
@@ -1474,8 +1382,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 임박 D-2",
-        "days_left": 2
+        "deadline_hook": "마감 임박 D-1",
+        "days_left": 1
       }
     },
     {
@@ -1498,17 +1406,17 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
       "policy_id": "179825",
       "source_title": "소버린 AX 얼라이언스 참여 스타트업 모집",
-      "headline": "[마감 D-5] 10억 원 혜택 가능? 소버린 AX 얼라이언스 참여 스타트업 모집",
+      "headline": "[마감 D-4] 10억 원 혜택 가능? 소버린 AX 얼라이언스 참여 스타트업 모집",
       "summary": "소버린 AX 얼라이언스 참여 스타트업 모집계획을 다음과 같이 공고하오니 대한민국 소버린AI 생태계를 만들어갈 스타트업은 신청하기 바랍니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-17 ~ 2026-12-16.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-5] 청소년 지원 대상·기간 정리",
+        "[마감 D-4] 청소년 지원 대상·기간 정리",
         "10억 원 혜택, 놓치기 쉬운 신청 조건: 소버린 AX 얼라이언스 참여 스타트업 모집",
         "전국 청소년 신청 전 체크포인트 | 소버린 AX 얼라이언스 참여 스타트업 모집"
       ],
@@ -1520,8 +1428,8 @@
         "style": "benefit-first",
         "used_amount_hook": true,
         "amount_hook": "10억 원",
-        "deadline_hook": "마감 D-5",
-        "days_left": 5
+        "deadline_hook": "마감 D-4",
+        "days_left": 4
       }
     },
     {
@@ -1531,7 +1439,7 @@
       "summary": "한국산업은행이 대한민국의 미래성장 및 혁신기술을 선도할 유망 스타트업 발굴 및 육성을 위해 2027년 상반기 「KDB NextONE 14기」 모집을 다음과 같이 공고합니다. 대상: 일반기업. 신청 기간: 2026-11-16 ~ 2026-12-18.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-7] 일반기업 지원 대상·기간 정리",
+        "[마감 D-6] 일반기업 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 상반기 KDB NextONE 14기 스타트업 모집",
         "서울 일반기업 신청 전 체크포인트 | 상반기 KDB NextONE 14기 스타트업 모집"
       ],
@@ -1543,18 +1451,18 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-7",
-        "days_left": 7
+        "deadline_hook": "마감 D-6",
+        "days_left": 6
       }
     },
     {
       "policy_id": "179828",
       "source_title": "2027년 상반기 KDB NextONE 대구 1기 스타트업 모집",
-      "headline": "[마감 D-7] 서울 일반기업 지원사업 | 상반기 KDB NextONE 대구 1기 스타트업 모집",
+      "headline": "[마감 D-6] 서울 일반기업 지원사업 | 상반기 KDB NextONE 대구 1기 스타트업 모집",
       "summary": "한국산업은행이 대한민국의 미래성장 및 혁신기술을 선도할 유망 스타트업 발굴 및 육성을 위해 2027년 상반기 「KDB NextONE 대구 1기」모집을 다음과 같이 공고합니다. 대상: 일반기업. 신청 기간: 2026-11-16 ~ 2026-12-18.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-7] 일반기업 지원 대상·기간 정리",
+        "[마감 D-6] 일반기업 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 상반기 KDB NextONE 대구 1기 스타트업 모집",
         "서울 일반기업 신청 전 체크포인트 | 상반기 KDB NextONE 대구 1기 스타트업 모집"
       ],
@@ -1566,8 +1474,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-7",
-        "days_left": 7
+        "deadline_hook": "마감 D-6",
+        "days_left": 6
       }
     },
     {
@@ -1577,7 +1485,7 @@
       "summary": "한국산업은행이 대한민국 경제 양대축의 하나인 동남권 지역 內 스타트업 발굴 및 육성을 위해 2027년 상반기「KDB NextONE 부산 6기」모집을 다음과 같이 공고합니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-16 ~ 2026-12-18.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-7] 청소년 지원 대상·기간 정리",
+        "[마감 D-6] 청소년 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 상반기 KDB NextONE 부산 6기 기업 모집",
         "전국 청소년 신청 전 체크포인트 | 상반기 KDB NextONE 부산 6기 기업 모집"
       ],
@@ -1589,18 +1497,18 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-7",
-        "days_left": 7
+        "deadline_hook": "마감 D-6",
+        "days_left": 6
       }
     },
     {
       "policy_id": "179824",
       "source_title": "2027년 「송파ICT청년창업지원센터」 입주 모집 공고",
-      "headline": "[마감 임박 D-2] 전국 대학생 지원사업 | 「송파ICT청년창업지원센터」 입주 모집 공고",
+      "headline": "[마감 임박 D-1] 전국 대학생 지원사업 | 「송파ICT청년창업지원센터」 입주 모집 공고",
       "summary": "『송파ICT청년창업지원센터』에서는 청년 창업가를 지원하기 위해 2027년 신규 입주기업을 모집하오니 참신하고 우수한 아이템으로 창업에 도전하고자 하는 청년들의 많은 참여 바랍니다. 대상: 대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-13 ~ 2026-12-13.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 임박 D-2] 대학생 지원 대상·기간 정리",
+        "[마감 임박 D-1] 대학생 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 「송파ICT청년창업지원센터」 입주 모집 공고",
         "전국 대학생 신청 전 체크포인트 | 「송파ICT청년창업지원센터」 입주 모집 공고"
       ],
@@ -1612,18 +1520,18 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 임박 D-2",
-        "days_left": 2
+        "deadline_hook": "마감 임박 D-1",
+        "days_left": 1
       }
     },
     {
       "policy_id": "179717",
       "source_title": "2026년 8회차 지식재산권 무료 초청교육 수요조사",
-      "headline": "마감 임박 D-3: 8회차 지식재산권 무료 초청교육 수요조사",
+      "headline": "마감 임박 D-2: 8회차 지식재산권 무료 초청교육 수요조사",
       "summary": "한국특허정보원은 개인, 소기업등 지식재산 정보가 필요한 다양한 계층을 대상으로 지식재산권과 관련된 폭넓은 교육기회를 제공하고자 「지식재산권 무료초청 교육」을 개최하오니, 관심있는 분들의 많은 참여를 부탁드립니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-09 ~ 2026-12-14.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 임박 D-3] 청소년 지원 대상·기간 정리",
+        "[마감 임박 D-2] 청소년 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 8회차 지식재산권 무료 초청교육 수요조사",
         "전국 청소년 신청 전 체크포인트 | 8회차 지식재산권 무료 초청교육 수요조사"
       ],
@@ -1635,31 +1543,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 임박 D-3",
-        "days_left": 3
-      }
-    },
-    {
-      "policy_id": "179698",
-      "source_title": "신산업 분야 및 시장전문가 예비위원단 공개모집",
-      "headline": "청소년 필수 확인: 신산업 분야 및 시장전문가 예비위원단 공개모집 (2026-11-04 ~ 2026-12-11)",
-      "summary": "창업진흥원에서는 창업지원사업 관련 평가 및 심의·의결 기구 등에 참여할「 신산업 분야 및 시장전문가 예비위원단 공개모집 」을 공고하오니 많은 참여 바랍니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-04 ~ 2026-12-11.",
-      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
-      "alternatives": [
-        "[마감 임박 D-0] 청소년 지원 대상·기간 정리",
-        "놓치기 쉬운 신청 조건: 신산업 분야 및 시장전문가 예비위원단 공개모집",
-        "전국 청소년 신청 전 체크포인트 | 신산업 분야 및 시장전문가 예비위원단 공개모집"
-      ],
-      "application_period_text": "2026-11-04 ~ 2026-12-11",
-      "status": "active",
-      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179698",
-      "source_org": "공공기관",
-      "meta": {
-        "style": "benefit-first",
-        "used_amount_hook": false,
-        "amount_hook": "",
-        "deadline_hook": "마감 임박 D-0",
-        "days_left": 0
+        "deadline_hook": "마감 임박 D-2",
+        "days_left": 2
       }
     },
     {
@@ -1682,7 +1567,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -1705,17 +1590,17 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2027-03-31까지",
-        "days_left": 110
+        "days_left": 109
       }
     },
     {
       "policy_id": "179684",
       "source_title": "2026년도 스타트업 및 중소기업 성장전략 세미나 참가기업 모집",
-      "headline": "[마감 D-4] 전국 청소년 지원사업 | 도 스타트업 및 중소기업 성장전략 세미나 참가기업 모집",
+      "headline": "[마감 임박 D-3] 전국 청소년 지원사업 | 도 스타트업 및 중소기업 성장전략 세미나 참가기업 모집",
       "summary": "스타트업 및 중소기업이 경영역량을 강화하고 지속가능한 성장기반을 마련할 수 있도록 특허·기업인증·세무·노무·법무·법률 등 6개 분야 전문가의 실무 중심 교육과 맞춤형 상담을 지원하는 세미나를 다음과 같이 안내드립니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-01 ~ 2026-12-15.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-4] 청소년 지원 대상·기간 정리",
+        "[마감 임박 D-3] 청소년 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 도 스타트업 및 중소기업 성장전략 세미나 참가기업 모집",
         "전국 청소년 신청 전 체크포인트 | 도 스타트업 및 중소기업 성장전략 세미나 참가기업 모집"
       ],
@@ -1727,8 +1612,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-4",
-        "days_left": 4
+        "deadline_hook": "마감 임박 D-3",
+        "days_left": 3
       }
     },
     {
@@ -1751,7 +1636,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -1774,7 +1659,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2027-02-28까지",
-        "days_left": 79
+        "days_left": 78
       }
     },
     {
@@ -1797,7 +1682,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -1820,7 +1705,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2027-01-31까지",
-        "days_left": 51
+        "days_left": 50
       }
     },
     {
@@ -1843,7 +1728,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2027-04-30까지",
-        "days_left": 140
+        "days_left": 139
       }
     },
     {
@@ -1866,7 +1751,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -1889,7 +1774,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -1912,7 +1797,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2027-05-31까지",
-        "days_left": 171
+        "days_left": 170
       }
     },
     {
@@ -1922,7 +1807,7 @@
       "summary": "㈜블루포인트파트너스에서 운영하는 스타팅포인트에서 하나의 독립공간 당, 하나의 창업팀에게 내어주는 팀빌딩, 피어러닝 프로젝트인 Bay7의 참여팀을 모집합니다. 대상: 대학생,일반인,대학,연구기관,1인 창조기업. 신청 기간: 2026-09-17 ~ 2026-12-15.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-4] 대학생 지원 대상·기간 정리",
+        "[마감 임박 D-3] 대학생 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 블루포인트파트너스 스타팅포인트 Bay7 참여팀 모집",
         "전국 대학생 신청 전 체크포인트 | 블루포인트파트너스 스타팅포인트 Bay7 참여팀 모집"
       ],
@@ -1934,8 +1819,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-4",
-        "days_left": 4
+        "deadline_hook": "마감 임박 D-3",
+        "days_left": 3
       }
     },
     {
@@ -1958,7 +1843,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2주 내 마감",
-        "days_left": 10
+        "days_left": 9
       }
     },
     {
@@ -1981,7 +1866,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2004,7 +1889,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2027,7 +1912,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2050,7 +1935,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2073,53 +1958,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
-      }
-    },
-    {
-      "policy_id": "178803",
-      "source_title": "2026 SVC Seoul Membership(Global) Recruitment Announcement",
-      "headline": "전국 2026 SVC Seoul Membership(Global) Recruitment Announcement | 지원대…",
-      "summary": "We hereby announce the recruitment of startup companies to participate in the \"SVC Seoul Global Membership\" designed to support foreign star... 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-08-06 ~ 2026-12-11.",
-      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
-      "alternatives": [
-        "[마감 임박 D-0] 청소년 지원 대상·기간 정리",
-        "놓치기 쉬운 신청 조건: 2026 SVC Seoul Membership(Global) Recruitment A…",
-        "전국 청소년 신청 전 체크포인트 | 2026 SVC Seoul Membership(Global) Recruit…"
-      ],
-      "application_period_text": "2026-08-06 ~ 2026-12-11",
-      "status": "active",
-      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178803",
-      "source_org": "공공기관",
-      "meta": {
-        "style": "benefit-first",
-        "used_amount_hook": false,
-        "amount_hook": "",
-        "deadline_hook": "마감 임박 D-0",
-        "days_left": 0
-      }
-    },
-    {
-      "policy_id": "178802",
-      "source_title": "2026 SVC Seoul 멤버십(확장형) 모집공고",
-      "headline": "청소년 필수 확인: 2026 SVC Seoul 멤버십(확장형) 모집공고 (2026-08-06 ~ 2026-12-11)",
-      "summary": "글로벌 진출을 희망하는 창업기업을 대상으로 공유오피스 및 회의공간 이용, 전문 자문 등을 제공하는「SVC Seoul 확장형 멤버십」에 참여할 창업기업을 다음과 같이 공고합니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-08-06 ~ 2026-12-11.",
-      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
-      "alternatives": [
-        "[마감 임박 D-0] 청소년 지원 대상·기간 정리",
-        "놓치기 쉬운 신청 조건: 2026 SVC Seoul 멤버십(확장형) 모집공고",
-        "전국 청소년 신청 전 체크포인트 | 2026 SVC Seoul 멤버십(확장형) 모집공고"
-      ],
-      "application_period_text": "2026-08-06 ~ 2026-12-11",
-      "status": "active",
-      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=178802",
-      "source_org": "공공기관",
-      "meta": {
-        "style": "benefit-first",
-        "used_amount_hook": false,
-        "amount_hook": "",
-        "deadline_hook": "마감 임박 D-0",
-        "days_left": 0
+        "days_left": 19
       }
     },
     {
@@ -2142,7 +1981,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2165,7 +2004,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2188,7 +2027,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2211,7 +2050,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-30까지",
-        "days_left": 19
+        "days_left": 18
       }
     },
     {
@@ -2234,7 +2073,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2257,7 +2096,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2280,7 +2119,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2303,7 +2142,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2326,7 +2165,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2349,7 +2188,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2372,7 +2211,7 @@
         "used_amount_hook": true,
         "amount_hook": "50%",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2395,7 +2234,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2418,7 +2257,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2027-05-29까지",
-        "days_left": 169
+        "days_left": 168
       }
     },
     {
@@ -2441,7 +2280,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2464,7 +2303,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2487,7 +2326,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2027-12-31까지",
-        "days_left": 385
+        "days_left": 384
       }
     },
     {
@@ -2510,7 +2349,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2533,7 +2372,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2556,7 +2395,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2579,7 +2418,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2028-04-30까지",
-        "days_left": 506
+        "days_left": 505
       }
     },
     {
@@ -2602,7 +2441,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2625,7 +2464,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2027-01-31까지",
-        "days_left": 51
+        "days_left": 50
       }
     },
     {
@@ -2648,7 +2487,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2671,7 +2510,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2694,7 +2533,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2717,7 +2556,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2740,7 +2579,7 @@
         "used_amount_hook": true,
         "amount_hook": "1,900만원",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2763,7 +2602,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2786,7 +2625,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2809,7 +2648,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2832,7 +2671,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2855,7 +2694,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2878,7 +2717,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2901,7 +2740,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2924,7 +2763,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -2934,7 +2773,7 @@
       "summary": "조달청에서 추진하고 있는 벤처나라 ‘벤처창업기업제품’ 등록 지원제도와 관련하여 공공조달시장 진출을 희망하는 스타트업과 벤처기업을 모집하고 있사오니 많은 관심과 참여 바랍니다. 대상: 일반기업. 신청 기간: 2026-03-03 ~ 2026-12-15.",
       "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
       "alternatives": [
-        "[마감 D-4] 일반기업 지원 대상·기간 정리",
+        "[마감 임박 D-3] 일반기업 지원 대상·기간 정리",
         "놓치기 쉬운 신청 조건: 벤처나라 벤처창업기업제품 등록 지원제도 기관 추천 희망 기업 모집",
         "서울 일반기업 신청 전 체크포인트 | 벤처나라 벤처창업기업제품 등록 지원제도 기관 추천 희망 기업 모집"
       ],
@@ -2946,8 +2785,8 @@
         "style": "benefit-first",
         "used_amount_hook": false,
         "amount_hook": "",
-        "deadline_hook": "마감 D-4",
-        "days_left": 4
+        "deadline_hook": "마감 임박 D-3",
+        "days_left": 3
       }
     },
     {
@@ -2970,7 +2809,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2027-12-31까지",
-        "days_left": 385
+        "days_left": 384
       }
     },
     {
@@ -2993,7 +2832,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2027-02-07까지",
-        "days_left": 58
+        "days_left": 57
       }
     },
     {
@@ -3016,7 +2855,7 @@
         "used_amount_hook": true,
         "amount_hook": "1,900만원",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -3039,7 +2878,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2027-01-31까지",
-        "days_left": 51
+        "days_left": 50
       }
     },
     {
@@ -3062,7 +2901,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -3085,7 +2924,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -3108,7 +2947,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -3131,7 +2970,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -3154,7 +2993,7 @@
         "used_amount_hook": false,
         "amount_hook": "",
         "deadline_hook": "2026-12-31까지",
-        "days_left": 20
+        "days_left": 19
       }
     },
     {
@@ -3227,6 +3066,29 @@
       }
     },
     {
+      "policy_id": "179943",
+      "source_title": "2026년 국토교통 창업지원센터 입주기업 추가 모집공고",
+      "headline": "전국 국토교통 창업지원센터 입주기업 추가 모집공고 | 지원대상·신청기간 한눈에",
+      "summary": "접수 마감 공고입니다. 국토교통부와 국토교통과학기술진흥원에서는 국토교통 분야 혁신기술 보유 기업을 맞춤형 지원하기 위하여 운영 중인 ‘국토교통 창업지원센터’에 입주할 기업을 모집하오니 많은 신청 바랍니다. 대상: 일반기업. 신청 기간: 2026-12-02 ~ 2026-12-11.",
+      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
+      "alternatives": [
+        "[접수 마감] 일반기업 지원 대상·기간 정리",
+        "놓치기 쉬운 신청 조건: 국토교통 창업지원센터 입주기업 추가 모집공고",
+        "전국 일반기업 신청 전 체크포인트 | 국토교통 창업지원센터 입주기업 추가 모집공고"
+      ],
+      "application_period_text": "2026-12-02 ~ 2026-12-11",
+      "status": "closed",
+      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179943",
+      "source_org": "공공기관",
+      "meta": {
+        "style": "benefit-first",
+        "used_amount_hook": false,
+        "amount_hook": "",
+        "deadline_hook": "접수 마감",
+        "days_left": null
+      }
+    },
+    {
       "policy_id": "179946",
       "source_title": "한국 스타트업을 위한 2027년 일본 진출 전략과 방향",
       "headline": "청소년 필수 확인: 한국 스타트업을 위한 2027년 일본 진출 전략과 방향 (2026-12-02 ~ 2026-12-09)",
@@ -3240,6 +3102,52 @@
       "application_period_text": "2026-12-02 ~ 2026-12-09",
       "status": "closed",
       "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179946",
+      "source_org": "민간",
+      "meta": {
+        "style": "benefit-first",
+        "used_amount_hook": false,
+        "amount_hook": "",
+        "deadline_hook": "접수 마감",
+        "days_left": null
+      }
+    },
+    {
+      "policy_id": "179923",
+      "source_title": "2027. 마을·청년 공유 플랫폼 어썸332st 카페 창업팀 모집",
+      "headline": "경기 2027. 마을·청년 공유 플랫폼 어썸332st 카페 창업팀 모집 | 지원대상·신청기간 한눈에",
+      "summary": "접수 마감 공고입니다. 성남시청소년청년재단 중원유스센터애서는 카페 창업을 희망하는 청년들이 실제 운영 경험을 통해 비즈니스 역량을 키우고 성공적인 자립 기반을 마련하는데 목적이 있습니다. 대상: 일반인. 신청 기간: 2026-12-01 ~ 2026-12-11.",
+      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
+      "alternatives": [
+        "[접수 마감] 일반인 지원 대상·기간 정리",
+        "놓치기 쉬운 신청 조건: 2027. 마을·청년 공유 플랫폼 어썸332st 카페 창업팀 모집",
+        "경기 일반인 신청 전 체크포인트 | 2027. 마을·청년 공유 플랫폼 어썸332st 카페 창업팀 모집"
+      ],
+      "application_period_text": "2026-12-01 ~ 2026-12-11",
+      "status": "closed",
+      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179923",
+      "source_org": "공공기관",
+      "meta": {
+        "style": "benefit-first",
+        "used_amount_hook": false,
+        "amount_hook": "",
+        "deadline_hook": "접수 마감",
+        "days_left": null
+      }
+    },
+    {
+      "policy_id": "179932",
+      "source_title": "고려대기술지주(주) 판교인큐베이팅센터 입주기업 모집공고",
+      "headline": "[접수 마감] 전국 청소년 지원사업 | 고려대기술지주(주) 판교인큐베이팅센터 입주기업 모집공고",
+      "summary": "접수 마감 공고입니다. 고려대학교기술지주는 판교지역에 신규 보육공간을 확보하고, 우수 기업의 입주 및 성장을 지원하고자 입주기업을 모집합니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-12-01 ~ 2026-12-11.",
+      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
+      "alternatives": [
+        "[접수 마감] 청소년 지원 대상·기간 정리",
+        "놓치기 쉬운 신청 조건: 고려대기술지주(주) 판교인큐베이팅센터 입주기업 모집공고",
+        "전국 청소년 신청 전 체크포인트 | 고려대기술지주(주) 판교인큐베이팅센터 입주기업 모집공고"
+      ],
+      "application_period_text": "2026-12-01 ~ 2026-12-11",
+      "status": "closed",
+      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179932",
       "source_org": "민간",
       "meta": {
         "style": "benefit-first",
@@ -3264,6 +3172,52 @@
       "status": "closed",
       "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179929",
       "source_org": "교육기관",
+      "meta": {
+        "style": "benefit-first",
+        "used_amount_hook": false,
+        "amount_hook": "",
+        "deadline_hook": "접수 마감",
+        "days_left": null
+      }
+    },
+    {
+      "policy_id": "179916",
+      "source_title": "2027년 DDM 청년창업센터 유니콘 신규 입주기업 모집",
+      "headline": "[접수 마감] 서울 대학생 지원사업 | DDM 청년창업센터 유니콘 신규 입주기업 모집",
+      "summary": "접수 마감 공고입니다. 청년이 중심이 되는 DDM 청년창업센터 유니콘 저희와 함께 꿈을 향해 나아갈 입주기업을 모집하오니 많은 관심과 참여 바랍니다. 대상: 대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-30 ~ 2026-12-11.",
+      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
+      "alternatives": [
+        "[접수 마감] 대학생 지원 대상·기간 정리",
+        "놓치기 쉬운 신청 조건: DDM 청년창업센터 유니콘 신규 입주기업 모집",
+        "서울 대학생 신청 전 체크포인트 | DDM 청년창업센터 유니콘 신규 입주기업 모집"
+      ],
+      "application_period_text": "2026-11-30 ~ 2026-12-11",
+      "status": "closed",
+      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179916",
+      "source_org": "교육기관",
+      "meta": {
+        "style": "benefit-first",
+        "used_amount_hook": false,
+        "amount_hook": "",
+        "deadline_hook": "접수 마감",
+        "days_left": null
+      }
+    },
+    {
+      "policy_id": "179918",
+      "source_title": "[부산대학교병원] 「2026년 의료·헬스케어 스타트업 인큐베이터 사업 」기술닥터 프로그램 모집 공고(재공고)",
+      "headline": "청소년 필수 확인: [부산대학교병원] 「2026년 의료·헬스케어 스타트업 인큐베이터 사업 」기술닥터 프로그램 모집 공고(…",
+      "summary": "접수 마감 공고입니다. 「의료·헬스케어 스타트업 인큐베이터 조성사업」의 일환으로, 의료·헬스케어 분야 기업의 현장 애로사항을 해소하고 기업경쟁력을 높이기 위해 기술닥터(전문가컨설팅) 프로그램 참여 기업을 다음과 같이 모집하오니 많은 관심과 참여 바랍니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-30 ~ 2026-12-11.",
+      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
+      "alternatives": [
+        "[접수 마감] 청소년 지원 대상·기간 정리",
+        "놓치기 쉬운 신청 조건: [부산대학교병원] 「2026년 의료·헬스케어 스타트업 인큐베이터 사업 」기술닥터 프로…",
+        "부산 청소년 신청 전 체크포인트 | [부산대학교병원] 「2026년 의료·헬스케어 스타트업 인큐베이터 사업 」기…"
+      ],
+      "application_period_text": "2026-11-30 ~ 2026-12-11",
+      "status": "closed",
+      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179918",
+      "source_org": "공공기관",
       "meta": {
         "style": "benefit-first",
         "used_amount_hook": false,
@@ -3471,6 +3425,29 @@
       "status": "closed",
       "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179904",
       "source_org": "민간",
+      "meta": {
+        "style": "benefit-first",
+        "used_amount_hook": false,
+        "amount_hook": "",
+        "deadline_hook": "접수 마감",
+        "days_left": null
+      }
+    },
+    {
+      "policy_id": "179878",
+      "source_title": "2026년 서울창업센터 관악 하반기 입주기업 모집",
+      "headline": "대학생 필수 확인: 서울창업센터 관악 하반기 입주기업 모집 (2026-11-26 ~ 2026-12-11)",
+      "summary": "접수 마감 공고입니다. 안녕하십니까. 대상: 대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-26 ~ 2026-12-11.",
+      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
+      "alternatives": [
+        "[접수 마감] 대학생 지원 대상·기간 정리",
+        "놓치기 쉬운 신청 조건: 서울창업센터 관악 하반기 입주기업 모집",
+        "전국 대학생 신청 전 체크포인트 | 서울창업센터 관악 하반기 입주기업 모집"
+      ],
+      "application_period_text": "2026-11-26 ~ 2026-12-11",
+      "status": "closed",
+      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179878",
+      "source_org": "공공기관",
       "meta": {
         "style": "benefit-first",
         "used_amount_hook": false,
@@ -3802,6 +3779,29 @@
       }
     },
     {
+      "policy_id": "179860",
+      "source_title": "2026년 3차 포텐셜씨드(Potential Seed) 경작형 프로그램 참여기업 모집 공고",
+      "headline": "[접수 마감] 전국 청소년 지원사업 | 3차 포텐셜씨드(Potential Seed) 경작형 프로그램 참여기업 모집 공고",
+      "summary": "접수 마감 공고입니다. 울산창조경제혁신센터에서는 『2026년 3차 포텐셜 씨드(Potential Seed) 경작형 프로그램』의 참여기업 모집을 다음과 같이 공고하오니 전국 유망 스타트업의 많은 참여 바랍니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-23 ~ 2026-12-11.",
+      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
+      "alternatives": [
+        "[접수 마감] 청소년 지원 대상·기간 정리",
+        "놓치기 쉬운 신청 조건: 3차 포텐셜씨드(Potential Seed) 경작형 프로그램 참여기업 모집 공고",
+        "전국 청소년 신청 전 체크포인트 | 3차 포텐셜씨드(Potential Seed) 경작형 프로그램 참여기업 모집…"
+      ],
+      "application_period_text": "2026-11-23 ~ 2026-12-11",
+      "status": "closed",
+      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179860",
+      "source_org": "공공기관",
+      "meta": {
+        "style": "benefit-first",
+        "used_amount_hook": false,
+        "amount_hook": "",
+        "deadline_hook": "접수 마감",
+        "days_left": null
+      }
+    },
+    {
       "policy_id": "179867",
       "source_title": "[ 모 집 ] GVC AI LLM API 개발 크레딧 지원 프로그램 – AI 스타트업 및 예비창업자 모집",
       "headline": "전국 [ 모 집 ] GVC AI LLM API 개발 크레딧 지원 프로그램 – AI 스타트업 및 예비창업자 모집 | 지원대…",
@@ -3861,6 +3861,29 @@
       "application_period_text": "2026-11-23 ~ 2026-12-03",
       "status": "closed",
       "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179879",
+      "source_org": "교육기관",
+      "meta": {
+        "style": "benefit-first",
+        "used_amount_hook": false,
+        "amount_hook": "",
+        "deadline_hook": "접수 마감",
+        "days_left": null
+      }
+    },
+    {
+      "policy_id": "179875",
+      "source_title": "2026년 3차 서울 AI 허브 신규 입주기업 모집",
+      "headline": "서울 3차 서울 AI 허브 신규 입주기업 모집 | 지원대상·신청기간 한눈에",
+      "summary": "접수 마감 공고입니다. 서울시에서 설립하고 서울대학교 공학연구원이 운영하고 있는 「서울 AI 허브」에서는 사무공간 제공 및 성장 지원 사업을 통하여 기업이 스케일업할 수 있도록 인공지능 분야 우수기업을 모집합니다. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-23 ~ 2026-12-11.",
+      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
+      "alternatives": [
+        "[접수 마감] 청소년 지원 대상·기간 정리",
+        "놓치기 쉬운 신청 조건: 3차 서울 AI 허브 신규 입주기업 모집",
+        "서울 청소년 신청 전 체크포인트 | 3차 서울 AI 허브 신규 입주기업 모집"
+      ],
+      "application_period_text": "2026-11-23 ~ 2026-12-11",
+      "status": "closed",
+      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179875",
       "source_org": "교육기관",
       "meta": {
         "style": "benefit-first",
@@ -3931,6 +3954,29 @@
       "status": "closed",
       "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179869",
       "source_org": "공공기관",
+      "meta": {
+        "style": "benefit-first",
+        "used_amount_hook": false,
+        "amount_hook": "",
+        "deadline_hook": "접수 마감",
+        "days_left": null
+      }
+    },
+    {
+      "policy_id": "179863",
+      "source_title": "경기과학기술대학교 창업보육센터 입주기업 모집 10차",
+      "headline": "경기 경기과학기술대학교 창업보육센터 입주기업 모집 10차 | 지원대상·신청기간 한눈에",
+      "summary": "접수 마감 공고입니다. 경기과학기술대학교 창업보육센터에서는 창업기업의 사업화 성공을 지원하고자 다음과 같이 신규입주기업을 모집합니다. 대상: 대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-23 ~ 2026-12-11.",
+      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
+      "alternatives": [
+        "[접수 마감] 대학생 지원 대상·기간 정리",
+        "놓치기 쉬운 신청 조건: 경기과학기술대학교 창업보육센터 입주기업 모집 10차",
+        "경기 대학생 신청 전 체크포인트 | 경기과학기술대학교 창업보육센터 입주기업 모집 10차"
+      ],
+      "application_period_text": "2026-11-23 ~ 2026-12-11",
+      "status": "closed",
+      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179863",
+      "source_org": "교육기관",
       "meta": {
         "style": "benefit-first",
         "used_amount_hook": false,
@@ -4551,52 +4597,6 @@
       "application_period_text": "2026-11-17 ~ 2026-11-25",
       "status": "closed",
       "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179823",
-      "source_org": "민간",
-      "meta": {
-        "style": "benefit-first",
-        "used_amount_hook": false,
-        "amount_hook": "",
-        "deadline_hook": "접수 마감",
-        "days_left": null
-      }
-    },
-    {
-      "policy_id": "179816",
-      "source_title": "앤틀러 이노베이션 포럼 : Breakthrough & Scale",
-      "headline": "[접수 마감] 전국 청소년 지원사업 | 앤틀러 이노베이션 포럼 : Breakthrough & Scale",
-      "summary": "접수 마감 공고입니다. ​Antler Innovation Forum ​2026 ​Breakthrough & Scale ​누구에게도 공유하지 않았던 스타트업의 고민과 통찰, 돌파와 성장의 이야기. 대상: 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업. 신청 기간: 2026-11-16 ~ 2026-12-11.",
-      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
-      "alternatives": [
-        "[접수 마감] 청소년 지원 대상·기간 정리",
-        "놓치기 쉬운 신청 조건: 앤틀러 이노베이션 포럼 : Breakthrough & Scale",
-        "전국 청소년 신청 전 체크포인트 | 앤틀러 이노베이션 포럼 : Breakthrough & Scale"
-      ],
-      "application_period_text": "2026-11-16 ~ 2026-12-11",
-      "status": "closed",
-      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179816",
-      "source_org": "민간",
-      "meta": {
-        "style": "benefit-first",
-        "used_amount_hook": false,
-        "amount_hook": "",
-        "deadline_hook": "접수 마감",
-        "days_left": null
-      }
-    },
-    {
-      "policy_id": "179834",
-      "source_title": "2027년 상반기「IBK창공(創工) UNIST캠프」모집 공고",
-      "headline": "대학생 필수 확인: 상반기「IBK창공(創工) UNIST캠프」모집 공고 (2026-11-16 ~ 2026-12-10)",
-      "summary": "접수 마감 공고입니다. IBK기업은행은 축적된 중소기업금융 노하우, 컨설팅 역량, 네트워크 등을 적극 활용하여 학생·예비창업기업들의 혁신 성장을 위해 2027년 상반기「IBK창공(創工) UNIST캠프」혁신창업기업을 모집합니다. 대상: 대학생,일반인. 신청 기간: 2026-11-16 ~ 2026-12-10.",
-      "cta": "신청 전 지원 자격·제출서류·일정을 공식 공고에서 확인하세요.",
-      "alternatives": [
-        "[접수 마감] 대학생 지원 대상·기간 정리",
-        "놓치기 쉬운 신청 조건: 상반기「IBK창공(創工) UNIST캠프」모집 공고",
-        "전국 대학생 신청 전 체크포인트 | 상반기「IBK창공(創工) UNIST캠프」모집 공고"
-      ],
-      "application_period_text": "2026-11-16 ~ 2026-12-10",
-      "status": "closed",
-      "official_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179834",
       "source_org": "민간",
       "meta": {
         "style": "benefit-first",
